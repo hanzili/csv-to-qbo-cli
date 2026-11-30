@@ -1,0 +1,5 @@
+id,Created (UTC),Type,Description,Amount,Fee,Net,Currency
+txn_1Q8a9b01,2026-11-01 09:14:22,charge,Annual Pro Plan - Northstar LLC,1200.00,35.10,1164.90,usd
+txn_1Q8a9b02,2026-11-02 15:42:05,charge,Monthly Starter - Harbor Goods,49.00,1.72,47.28,usd
+txn_1Q8a9b03,2026-11-05 11:08:44,refund,Refund - Harbor Goods,-49.00,0.00,-49.00,usd
+txn_1Q8a9b04,2026-11-07 00:00:00,payout,STRIPE PAYOUT TO CHECKING,-1163.18,0.00,-1163.18,usd
