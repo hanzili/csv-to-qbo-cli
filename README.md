@@ -4,6 +4,9 @@ A zero-dependency Python 3 CLI (`csv_to_qbo.py`) for bookkeepers, accountants, a
 
 > **Try it Free in Your Browser (100% Local, Zero Upload):** Convert bank & Stripe CSVs to QuickBooks Web Connect (`.qbo` / OFX) with deterministic deduplicated `FITID`s, build MACRS depreciation schedules, and validate NACHA ACH files completely client-side — a one-time-payment alternative to ProperSoft Bank2QBO & MoneyThumb. Launch **[BookBridge (`https://qboconvert.hanzilla.co`)](https://qboconvert.hanzilla.co)** · [CSV to QBO Converter](https://qboconvert.hanzilla.co/csv-to-qbo-converter) · [NACHA ACH Validator](https://qboconvert.hanzilla.co/nacha-file-validator)
 
+> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
+> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[BookBridge Free Demo](https://qboconvert.hanzilla.co)** · **[One-Time Pack ($19, 50 exports, No Subscription)](https://buy.stripe.com/4gM00l4DT4Adg1KfcTgQE02)** · **[Firm Annual Unlimited ($199/yr, Stripe PDF Invoice)](https://buy.stripe.com/bJe6oJeeteaNaHq1m3gQE03)**.
+
 ## What It Does
 
 - **QuickBooks `.qbo` (OFX 1.02 SGML) Generation:**
