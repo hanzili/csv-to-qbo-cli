@@ -2,11 +2,7 @@
 
 A zero-dependency Python 3 CLI (`csv_to_qbo.py`) for bookkeepers, accountants, and developers to convert bank and Stripe CSV exports into valid **Intuit QuickBooks Web Connect (`.qbo` / OFX 1.02 SGML)** files with deterministic deduplicated `FITID`s and configurable `INTU.BID`, plus a local **94-character NACHA ACH file validator** (`--validate-nacha`).
 
-> **Need browser-local CSV-to-QBO conversion, MACRS depreciation schedules, and NACHA validation with zero cloud uploads?**
-> Try **[BookBridge (`https://qboconvert.hanzilla.co`)](https://qboconvert.hanzilla.co)** — 100% client-side accounting & bank-feed toolkit:
-> - [CSV to QBO Web Connect Converter](https://qboconvert.hanzilla.co/csv-to-qbo-converter)
-> - [MACRS Depreciation Schedule Calculator](https://qboconvert.hanzilla.co/macrs-depreciation-calculator)
-> - [NACHA ACH 94-Character File Validator](https://qboconvert.hanzilla.co/nacha-file-validator)
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Convert bank & Stripe CSVs to QuickBooks Web Connect (`.qbo` / OFX) with deterministic deduplicated `FITID`s, build MACRS depreciation schedules, and validate NACHA ACH files completely client-side — a one-time-payment alternative to ProperSoft Bank2QBO & MoneyThumb. Launch **[BookBridge (`https://qboconvert.hanzilla.co`)](https://qboconvert.hanzilla.co)** · [CSV to QBO Converter](https://qboconvert.hanzilla.co/csv-to-qbo-converter) · [NACHA ACH Validator](https://qboconvert.hanzilla.co/nacha-file-validator)
 
 ## What It Does
 
