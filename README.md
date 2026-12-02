@@ -2,10 +2,8 @@
 
 A zero-dependency Python 3 CLI (`csv_to_qbo.py`) for bookkeepers, accountants, and developers to convert bank and Stripe CSV exports into valid **Intuit QuickBooks Web Connect (`.qbo` / OFX 1.02 SGML)** files with deterministic deduplicated `FITID`s and configurable `INTU.BID`, plus a local **94-character NACHA ACH file validator** (`--validate-nacha`).
 
-> **Try it Free in Your Browser (100% Local, Zero Upload):** Convert bank & Stripe CSVs to QuickBooks Web Connect (`.qbo` / OFX) with deterministic deduplicated `FITID`s, build MACRS depreciation schedules, and validate NACHA ACH files completely client-side — a one-time-payment alternative to ProperSoft Bank2QBO & MoneyThumb. Launch **[BookBridge (`https://qboconvert.hanzilla.co`)](https://qboconvert.hanzilla.co)** · [CSV to QBO Converter](https://qboconvert.hanzilla.co/csv-to-qbo-converter) · [NACHA ACH Validator](https://qboconvert.hanzilla.co/nacha-file-validator)
-
-> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
-> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[BookBridge Free Demo](https://qboconvert.hanzilla.co)** · **[Free 7-Day Firm Trial (No Card)](https://qboconvert.hanzilla.co/?trial=1)** · **[One-Time Pack ($19, 50 exports, No Subscription)](https://buy.stripe.com/4gM00l4DT4Adg1KfcTgQE02)** · **[Firm Annual Unlimited ($199/yr, Stripe PDF Invoice)](https://buy.stripe.com/bJe6oJeeteaNaHq1m3gQE03)** · Use code **`FIRM20`** at checkout for **20% off**.
+> **Browser Workbench (100% Local, Zero File Upload):** Visual CSV/Excel → `.QBO`/`.IIF` column mapper with a searchable 58-bank official `INTU.BID` directory, live raw OFX code inspector, and **1-Click Broken `.QBO` / `.OFX` `OL-222` Auto-Repair** (unescaped `&<>`, bad `INTU.BID`, duplicate `FITID`s, UTF-8 BOM, malformed dates). Includes **3 clean full-file exports/repairs free** — zero files ever leave browser memory.
+> Launch **[BookBridge (`https://qboconvert.hanzilla.co`)](https://qboconvert.hanzilla.co)** · [ProperSoft Alternative](https://qboconvert.hanzilla.co/propersoft-alternative) · [Free 7-Day Firm Trial](https://qboconvert.hanzilla.co/?trial=1) · [One-Time Pack ($19, 50 files)](https://buy.stripe.com/4gM00l4DT4Adg1KfcTgQE02) · [Firm Unlimited ($199/yr)](https://buy.stripe.com/bJe6oJeeteaNaHq1m3gQE03) (code `FIRM20` for 20% off).
 
 ## What It Does
 
